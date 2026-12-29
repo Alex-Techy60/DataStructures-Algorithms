@@ -6,7 +6,7 @@ class Solution {
         }
 
         int[] f = new int[1 << n];
-        java.util.Arrays.fill(f, -1);
+        Arrays.fill(f, -1);
         f[0] = 0;
         for (int s = 0; s < 1 << n; ++s) {
             if (f[s] == -1) {
